@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+
+    <link rel="stylesheet" href="Netflex-clone.css">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">NETFLIX</div>
+        <ul class="nav-links" id="menulist">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">My List</a></li>
+            <li><a href="#">Sign In</a></li>
+        </ul>
+           <div class="menu-icon">
+            <i class="fa-solid fa-bars" onclick="togglemenu()"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Unlimited movies, <br> TV shows and more.</h1>
+            <p>Watch anywhere. Cancel anytime.</p>
+            <div class="btn">
+                <input type="email" placeholder="enter the email" required>
+                <button>Get Started</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Content Sections -->
+    <section class="content">
+        <h2>Popular on Netflix</h2>
+        <div class="row">
+            <img src="movie1.jpg" alt="Movie 1">
+            <img src="movie2.jpg" alt="Movie 2">
+            <img src="movie3.jpg" alt="Movie 3">
+            <img src="movie4.jpg" alt="Movie 4">
+            <img src="movie5.jpg" alt="Movie 5">
+            <img src="movie6.jpg" alt="Movie 6">
+
+        </div>
+    </section>
+
+    <section class="content">
+        <h2>Trending Now</h2>
+        <div class="row">
+            <img src="movie7.jpg" alt="Movie 7">
+            <img src="movie8.jpg" alt="Movie 8">
+            <img src="movie9.jpg" alt="Movie 9">
+            <img src="movie10.jpg" alt="Movie 10">
+            <img src="movie11.jpg" alt="Movie 11">
+            <img src="movie12.jpg" alt="Movie 12">
+
+        </div>
+    </section>
+
+    <section class="content">
+        <h2>Watch Again</h2>
+        <div class="row">
+            <img src="movie5.jpg" alt="Movie 5">
+            <img src="movie6.jpg" alt="Movie 6">
+            <img src="movie7.jpg" alt="Movie 7">
+            <img src="movie8.jpg" alt="Movie 8">
+            <img src="movie9.jpg" alt="Movie 9">
+            <img src="movie3.jpg" alt="Movie 3">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Questions? Call 000-000-0000</p>
+
+        <div class="footer-links">
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Speed Test</a></li>
+            </ul>
+
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Legal Notices</a></li>
+            </ul>
+
+            <ul>
+                <li><a href="#">Account</a></li>
+                <li><a href="#">Ways to Watch</a></li>
+                <li><a href="#">Corporate Information</a></li>
+                <li><a href="#">Only on Netflix</a></li>
+            </ul>
+
+            <ul>
+                <li><a href="#">Media Center</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <p class="copy">© 2025 Netflix Clone | Created for Educational Purposes Only</p>
+    </footer>
+
+
+
+
+
+        <script>
+        let menulist = document.getElementById("menulist")
+        menulist.style.maxHeight = "0px";
+
+        function togglemenu() {
+            if (menulist.style.maxHeight === "0px") {
+
+                menulist.style.maxHeight = "300px";
+            } else {
+                menulist.style.maxHeight = "0px";
+            }
+
+        }
+        </script>
+</body>
+
+</html>
